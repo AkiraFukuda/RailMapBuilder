@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>RailMapBuilder · 铁路地图编辑器</title>
+  </head>
+  <body>
+    <header>
+      <b class="brand"><i data-lucide="tram-front"></i>RailMapBuilder</b
+      ><button id="project">项目</button
+      ><input id="title" aria-label="项目名称" /><span id="saved"></span>
+      <div class="sep"></div>
+      <button id="undo" title="撤销 Ctrl Z"></button
+      ><button id="redo" title="重做 Ctrl Y"></button
+      ><button id="save" title="保存 Ctrl S"></button>
+      <div class="sp"></div>
+      <input
+        id="search"
+        placeholder="搜索对象 / 纬度, 经度"
+        type="search"
+      /><button id="theme" title="切换主题"></button
+      ><button id="help" title="操作指南"></button
+      ><button class="primary" id="export">导出项目</button>
+    </header>
+    <main>
+      <nav></nav>
+      <aside>
+        <div id="tabs"></div>
+        <div id="list"></div>
+      </aside>
+      <section>
+        <div id="map"></div>
+        <canvas id="rails"></canvas>
+        <div id="info"></div>
+        <div id="levels"></div>
+        <div id="controls"></div>
+        <div id="notice"></div>
+      </section>
+      <article></article>
+    </main>
+    <footer>
+      <strong id="mode"></strong><span id="hint"></span>
+      <div class="sp"></div>
+      <button id="snap">吸附</button><span id="coord"></span
+      ><span id="zoom"></span>
+    </footer>
+    <dialog></dialog>
+    <input type="file" id="file" hidden accept=".railmap,.json,.geojson" />
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
